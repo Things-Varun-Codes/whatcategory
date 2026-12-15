@@ -73,7 +73,7 @@ The list of emoji and their subgroups. Same licence as CLDR above.
 
 © Unicode, Inc. Unicode License v3, see above.
 
-## iD tagging schema (@openstreetmap/id-tagging-schema 7.3.0)
+## iD tagging schema (@openstreetmap/id-tagging-schema 7.4.0)
 
 Place type names and search terms in data/words.
 
