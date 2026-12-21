@@ -153,7 +153,7 @@ One user's log of 26 expenses, predicted in order and then learned: **17** right
 - ko "호텔" want "accommodation" got null
 - ko "약국" want "health" got null
 - ko "월세" want "rent" got null [no emoji concept]
-- th "ข้าวมันไก่" want "eating-out" got fuel 0.117
+- th "ข้าวมันไก่" want "eating-out" got fuel 0.116
 - th "เซเว่น" want ["groceries","shopping"] got entertainment 0.11
 - th "ตั๋วรถไฟ" want "transport" got null
 - th "โรงแรม" want "accommodation" got null
@@ -196,7 +196,7 @@ One user's log of 26 expenses, predicted in order and then learned: **17** right
 - fr "Loyer" want "rent" got null [no emoji concept]
 - es "Tapas con amigos" want "eating-out" got null
 - es "Compra semanal" want "groceries" got null
-- es "Metro" want "transport" got fuel 0.13
+- es "Metro" want "transport" got fuel 0.131
 - es "Vuelo a Madrid" want "flights" got null
 - es "Hotel en Sevilla" want "accommodation" got null
 - es "Entradas concierto" want "entertainment" got null
@@ -218,7 +218,7 @@ One user's log of 26 expenses, predicted in order and then learned: **17** right
 - nl "Avondeten" want "eating-out" got null
 - nl "Albert Heijn" want "groceries" got null
 - nl "Treinkaartje" want "transport" got null
-- nl "Vlucht naar Londen" want "flights" got utilities 0.173
+- nl "Vlucht naar Londen" want "flights" got utilities 0.174
 - nl "Hotel Amsterdam" want "accommodation" got null
 - nl "Energierekening" want "utilities" got null
 - nl "Huur" want "rent" got transport 0.151 [no emoji concept]
@@ -415,7 +415,7 @@ One user's log of 26 expenses, predicted in order and then learned: **17** right
 - en "Personal trainer" want null got trains 0.122
 - it "Case" want "casa" got null
 - it "Trenta" want null got treni 0.113 [thirty]
-- it "Posto auto" want null got posta 0.344 [parking space]
+- it "Posto auto" want null got posta 0.35 [parking space]
 - ru "За квартиру" want "flat" got null
 - ru "Банка варенья" want null got bank 0.535 [jar of jam]
 - fr "Voyager" want "voyages" got null
